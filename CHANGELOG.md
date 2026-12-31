@@ -11,7 +11,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ### Changed
 
-- Update the README: new demo picture, donation link removed.
+- Update the README and the demo picture.
 
 ## [0.2.2] - 2026-02-24
 
